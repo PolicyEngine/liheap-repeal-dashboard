@@ -2,8 +2,8 @@
  "year": 2027,
  "model": {
   "package": "policyengine-us",
-  "version": "2.152.16",
-  "commit": "794e17e675d9670ce3d0e8481f277aecd4e6009f"
+  "version": "2.162.1",
+  "commit": "50af7fba6908a17bff784c297440acd179252136"
  },
  "states": [
   {
