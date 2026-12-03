@@ -47,7 +47,7 @@ The calculator makes no API calls. `scripts/generate_liheap_grids.py` runs a loc
 
 Every amount shown is one model run for that exact household. The page never interpolates between runs, so its inputs are limited to the households that were run:
 
-- **Household**: one or two adults (age 40) and zero to six children (age 10). All income is one adult's wages.
+- **Household**: one or two adults (age 40) and zero to six children (age 10). All income is one adult's wages. The household owns its home with a mortgage, or rents it when heat is included in rent.
 - **Income**: $500 steps from $0 to just past the income where the state stops paying. A first pass in $5,000 steps up to $250,000 finds that income.
 - **Heating source**: electricity, natural gas, fuel oil, kerosene, propane, wood, coal, other fuel, or heat included in rent ($12,000 of yearly rent, natural gas heat). States that can pay a home with no heating add that choice.
 - **Yearly bill**: ten levels from $300 to $5,000. A home not heated with electricity also has a $1,500 electric bill.

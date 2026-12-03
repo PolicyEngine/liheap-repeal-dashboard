@@ -63,7 +63,8 @@ export default function PolicyOverview({ onTabChange }: { onTabChange?: (tab: st
           </li>
           <li>
             A home not heated with electricity also has a $1,500 yearly electric bill. Heat
-            included in rent assumes natural gas heat and $12,000 of yearly rent.
+            included in rent assumes natural gas heat and $12,000 of yearly rent. Every other
+            household owns its home with a mortgage.
           </li>
           <li>
             Where benefits vary by county, the state&apos;s most populous county is used. Alaska uses

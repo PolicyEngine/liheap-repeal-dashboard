@@ -239,6 +239,13 @@ def build_frame(state, year, scen, variant_inputs):
         # Without this the model also computes a federal rent subsidy for any
         # low-income renter with pre-subsidy rent, received or not.
         f"housing_assistance__{y}": np.zeros(len(hh)),
+        # The household owns its home with a mortgage, or rents it when heat is
+        # included in rent. Hawaii pays a flat amount to a household with no
+        # rent or mortgage cost, and a household that reports no tenure counts
+        # as one. No other state's LIHEAP rules read this input.
+        f"tenure_type__{y}": per_person(
+            np.where(heat_in_rent, "RENTED", "OWNED_WITH_MORTGAGE")
+        ),
         f"state_fips__{y}": np.full(len(hh), fips),
         f"heating_type__{y}": per_person(fuel_names),
         f"heat_expense_included_in_rent__{y}": per_person(heat_in_rent),
